@@ -1,0 +1,24 @@
+# .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.log
+
+# User secrets / local env
+secrets.json
+.env
+.env.local
+.env.*.local
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
